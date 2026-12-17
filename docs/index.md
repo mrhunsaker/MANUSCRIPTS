@@ -1,42 +1,37 @@
 # Manuscripts
 
-This repository is a collection of published manuscripts and associated scholarly materials. It is primarily an archive and distribution point, not a software package; there is no general build or runtime procedure.
+A repository archive of scholarly publications and related materials. It is primarily a document collection and distribution point, not a software package; there is no general build or runtime procedure.
 
 [Open the manuscript repository](https://github.com/mrhunsaker/MANUSCRIPTS)
 
-## Finding and downloading a manuscript
+## Browse the collection
 
-1. Open the [repository file browser](https://github.com/mrhunsaker/MANUSCRIPTS).
-2. Browse the folders and files to locate the manuscript or supplementary material of interest.
-3. Open the file in GitHub to inspect its name, format, and any accompanying notes.
-4. Use GitHub's **Download** control for an individual file when available, or use **Download ZIP** from the repository's **Code** menu to obtain the repository contents together.
+The repository currently organizes materials into three top-level collections:
 
-For a stable citation or distribution link, prefer a release asset or a publisher's version-of-record link when one is provided alongside the manuscript. A repository file URL is useful for viewing a specific file, but it should not be mistaken for a DOI or publisher citation.
+- [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
+- [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
+- [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
 
-## File formats and versions
+The [download catalog](download-catalog.md) provides direct links to the PDFs currently indexed in the repository, and a ZIP link for downloading the complete repository snapshot.
 
-The repository README identifies this project as a published-manuscript repository but does not provide a complete catalog, DOI list, or file-format inventory. Consequently, this page does not claim that every item is available in a particular format or that every manuscript is the publisher's final formatted version. Check the individual file and any accompanying metadata for its status.
+## Downloading files
 
-## Citation and reuse
+For an individual PDF, open its entry in the [download catalog](download-catalog.md), then use GitHub's download/raw-file control. To obtain the full archive, use the ZIP download link in the catalog or GitHub's **Code → Download ZIP** control.
 
-Cite the published work using the citation information supplied by the journal, publisher, DOI record, or manuscript itself. Repository availability does not change the copyright or license terms of an individual publication. Check the rights statement for each item before redistributing or reusing it.
+A ZIP archive is a snapshot of the selected branch at the time of download. It does not provide a persistent citation or version-of-record guarantee.
 
-## Questions or corrections
+## Citation and publication metadata
 
-If a file is missing, mislabeled, or associated with incorrect publication metadata, use the [repository issue tracker](https://github.com/mrhunsaker/MANUSCRIPTS/issues) or the repository's contact information where provided.
+Filenames are storage labels, not complete bibliographic citations. For scholarly citation, verify the author list, publication year, title, journal or book, volume, issue, page range, and DOI against the publisher's version of record or a trusted bibliographic database. Use the dissertation's institutional record where relevant.
 
-## Collection guide
+The repository README does not contain a DOI list or formal catalog metadata. The download catalog therefore identifies files but does not assert that each PDF is the publisher's final formatted version or that the collection is complete.
+
+## Copyright and reuse
+
+Repository availability does not establish permission to redistribute or reuse a published article or book chapter. Check the rights statement for each work and the publisher's policy before copying, posting, adapting, or distributing a PDF. Where possible, link to the publisher's open-access version or an author-accepted manuscript with clearly documented reuse terms.
+
+## Collection documentation
 
 - [Collection structure and download instructions](collection-guide.md)
 - [Direct PDF download catalog](download-catalog.md)
-- [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
-- [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
-- [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
-
-
-## Collection guide
-
-- [Collection structure and download instructions](collection-guide.md)
-- [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
-- [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
-- [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
+- [Repository file browser](https://github.com/mrhunsaker/MANUSCRIPTS)
