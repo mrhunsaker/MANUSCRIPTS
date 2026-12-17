@@ -24,3 +24,10 @@ Cite the published work using the citation information supplied by the journal, 
 ## Questions or corrections
 
 If a file is missing, mislabeled, or associated with incorrect publication metadata, use the [repository issue tracker](https://github.com/mrhunsaker/MANUSCRIPTS/issues) or the repository's contact information where provided.
+
+## Collection guide
+
+- [Collection structure and download instructions](collection-guide.md)
+- [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
+- [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
+- [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
