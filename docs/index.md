@@ -28,6 +28,7 @@ If a file is missing, mislabeled, or associated with incorrect publication metad
 ## Collection guide
 
 - [Collection structure and download instructions](collection-guide.md)
+- [Direct PDF download catalog](download-catalog.md)
 - [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
 - [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
 - [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
