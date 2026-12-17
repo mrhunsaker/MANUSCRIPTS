@@ -31,3 +31,11 @@ If a file is missing, mislabeled, or associated with incorrect publication metad
 - [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
 - [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
 - [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
+
+
+## Collection guide
+
+- [Collection structure and download instructions](collection-guide.md)
+- [Journal manuscripts](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Manuscripts)
+- [Book chapters](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Chapters)
+- [Dissertation](https://github.com/mrhunsaker/MANUSCRIPTS/tree/master/Dissertation)
