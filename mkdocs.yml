@@ -1,0 +1,5 @@
+site_name: MANUSCRIPTS
+site_url: https://mrhunsaker.github.io/MANUSCRIPTS/
+repo_url: https://github.com/mrhunsaker/MANUSCRIPTS
+theme:
+  name: catppuccin
